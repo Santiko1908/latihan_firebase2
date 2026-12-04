@@ -1,3 +1,10 @@
+Identitas Mahasiswa
+Keterangan	Data
+Nama	Angger Santikok
+NIM	1124160099
+Program Studi	Software Engineering
+
+
 # Flutter Firebase Authentication & Cloud Messaging
 
 Project ini merupakan aplikasi Flutter untuk mempelajari implementasi Firebase, khususnya Firebase Authentication dan Firebase Cloud Messaging (FCM). Aplikasi dikembangkan untuk memahami proses autentikasi pengguna, pengelolaan FCM Token, serta pengiriman dan penerimaan push notification pada perangkat Android.
