@@ -1,9 +1,11 @@
-Identitas Mahasiswa
-Keterangan	Data
-Nama	Angger Santikok
-NIM	1124160099
-Program Studi	Software Engineering
+## Identitas Mahasiswa
 
+| Keterangan | Data |
+|---|---|
+| Nama | Angger Santiko |
+| NIM | 1124160099 |
+| Program Studi | Teknik Informatika |
+| Kelas | TISE24 Malam |
 
 # Flutter Firebase Authentication & Cloud Messaging
 
