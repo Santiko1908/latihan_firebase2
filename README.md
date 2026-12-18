@@ -1,7 +1,11 @@
 ## Identitas Mahasiswa
 
 | Keterangan | Data |
-|---|---|
+|---|---|<img width="720" height="1520" alt="WhatsApp Image 2026-12-19 at 01 16 05" src="https://github.com/user-attachments/assets/5c8bcbb1-c5a5-4786-ae04-047a4670bfc2" />
+<img width="720" height="1520" alt="WhatsApp Image 2026-12-19 at 01 16 05" src="https://github.com/user-attachments/assets/c4374ac5-4127-4fee-875d-9fa2b71b5a17" />
+<img width="720" height="1520" alt="WhatsApp Image 2026-12-19 at 01 16 05" src="https://github.com/user-attachments/assets/2e871855-6a0a-4d88-8ed3-b3cd7f6539d6" />
+<img width="720" height="1520" alt="WhatsApp Image 2026-12-19 at 01 16 05" src="https://github.com/user-attachments/assets/2531eb15-9e03-4e09-bb6e-1918f9558647" />
+
 | Nama | Angger Santiko |
 | NIM | 1124160099 |
 | Program Studi | Teknik Informatika |
