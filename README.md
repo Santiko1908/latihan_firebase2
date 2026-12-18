@@ -80,6 +80,20 @@ flutter run
 <img width="720" height="1520" alt="image" src="https://github.com/user-attachments/assets/4c7c2de4-4308-4e94-b198-ebb5de0f30c8" />
 
 
+$teks = @'
+
+### 4. Pengiriman Push Notification melalui Web Admin
+
+Admin dapat memilih pengguna tujuan dan mengirim notifikasi melalui halaman Web Admin. Pengujian dilakukan untuk memastikan backend memproses permintaan dan mengirimkan notifikasi kepada perangkat yang sesuai.
+
+<p align="center">
+  <img src="docs/screenshots/notifikasi-di-perangkat.jpeg" width="350" alt="Tiga notifikasi diterima di perangkat Android">
+</p>
+
+Pengujian pada 10 Desember 2026: tiga notifikasi ("Cogan Global", "Info loker", "Info Nongki bosss") berhasil diterima di perangkat melalui aplikasi flutter_firebase_auth.
+'@
+Add-Content -Path README.md -Value $teks -Encoding utf8
+git --no-pager diff --stat
 
 
 ## Kesimpulan
